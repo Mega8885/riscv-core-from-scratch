@@ -37,3 +37,4 @@ Pull down resistors(I didn't tell this in the things learnt since I found this o
 Current limiting resistors (220-330ohms)
 Power supply (3.3V)
 AND gate IC, OR gate IC and XOR gate IC, I used the 74HC series chips.
+There is only schematics but no png of this, as I did not made an exclusive 1 bit adder, I made this as part of the 2 bit adder.
